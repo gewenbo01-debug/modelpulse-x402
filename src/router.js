@@ -167,7 +167,7 @@ export async function routeRequest(req, res, { fetchFn = fetch } = {}) {
   const pathname = urlObj.pathname;
   const sp = urlObj.searchParams;
 
-  if (pathname === "/icon.svg") {
+  if (pathname === "/icon.svg" || pathname === "/favicon.ico") {
     const svg = fs.readFileSync(path.join(PUBLIC_DIR, "icon.svg"));
     return sendRaw(req, res, 200, svg, { "Content-Type": "image/svg+xml; charset=utf-8" });
   }
