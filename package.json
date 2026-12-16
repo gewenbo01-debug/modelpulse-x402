@@ -1,0 +1,28 @@
+{
+  "name": "modelpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key HuggingFace open-weight LLM VRAM/quantization sizing, commercial license & pickle security audit, and self-host vs OpenRouter break-even oracle via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "modelpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "huggingface",
+    "vram-calculator",
+    "llm-quantization",
+    "open-weight-models",
+    "openrouter-pricing",
+    "vllm",
+    "safetensors",
+    "base-usdc",
+    "mcp",
+    "x402",
+    "ai-agent"
+  ],
+  "license": "MIT"
+}
