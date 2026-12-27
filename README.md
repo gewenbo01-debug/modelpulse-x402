@@ -1,5 +1,7 @@
 # ModelPulse x402 · Open-Weight LLM VRAM Sizing, License Audit & OpenRouter Break-Even Oracle
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-modelpulse-x402-3150b6c7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-modelpulse-x402-3150b6c7)
+
 Zero-API-key HuggingFace `safetensors` parameter extraction, pickle weight security scanning, commercial license verification (`Apache-2.0`/`MIT` vs `NC`/`gated`), multi-GPU tensor-parallel sizing (`RTX 4090` / `L40S` / `A100` / `H100` / `H200` / `B200` / `Mac Studio M3 Ultra`), and live self-host vs OpenRouter monthly break-even calculation over REST, x402 Base USDC, Streamable HTTP MCP, and local `stdio` CLI.
 
 ## Links
